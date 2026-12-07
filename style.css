@@ -1,0 +1,32 @@
+:root {
+  --bg: #fbf7f1; --fg: #1f1a17; --muted: #5c524b; --card: #ffffff; --border: #e6ddd2;
+  --accent: #8a4b00; --accent-bar: #e89a2c; --focus: #8a4b00;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1a1513; --fg: #f4eee8; --muted: #b9ada3; --card: #231d1a; --border: #3a312c;
+          --accent: #f2a646; --accent-bar: #f2a646; --focus: #f2a646; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans", "Segoe UI", system-ui, sans-serif; }
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; align-items: center; gap: .9rem; padding-top: 2.5rem; padding-bottom: 1rem; }
+header img { width: 64px; height: 64px; border-radius: 14px; }
+header .name { font-size: 1.6rem; font-weight: 700; line-height: 1.2; margin: 0; }
+header .tag { color: var(--muted); margin: 0; font-size: .95rem; }
+nav { max-width: 44rem; margin: 0 auto; padding: .25rem 1.25rem 1rem; display: flex; flex-wrap: wrap; gap: .5rem 1.25rem;
+  border-bottom: 1px solid var(--border); }
+nav a { padding: .6rem 0; min-height: 44px; display: inline-flex; align-items: center; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
+h1 { font-size: 1.9rem; line-height: 1.25; margin: 2rem 0 .5rem; }
+h2 { font-size: 1.3rem; margin: 2.2rem 0 .5rem; padding-left: .75rem; border-left: 4px solid var(--accent-bar); }
+h3 { font-size: 1.05rem; margin: 1.4rem 0 .3rem; }
+p, li { max-width: 68ch; }
+.note { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.1rem; }
+.muted { color: var(--muted); }
+dl dt { font-weight: 600; margin-top: .9rem; }
+dl dd { margin: .2rem 0 0 0; }
+footer { margin-top: 3rem; padding-top: 1.25rem; padding-bottom: 2.5rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .9rem; }

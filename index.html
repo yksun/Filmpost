@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filmpost — Support</title>
+<meta name="description" content="Support for Filmpost, an independent camera companion app that copies original JPEGs from your camera to Apple Photos.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="alternate" hreflang="zh-Hans" href="https://yksun.github.io/Filmpost/zh-Hans/">
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="" width="64" height="64">
+  <div><p class="name">Filmpost</p><p class="tag">Independent camera companion application</p></div>
+</header>
+<nav aria-label="Site">
+  <a href="./" aria-current="page">Support</a>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+</nav>
+<main>
+<h1>Support</h1>
+<p>Filmpost copies the original JPEG files from your camera to Apple Photos on your iPhone — byte for byte, with all metadata — and sorts them into albums by camera, look, date and place. RAW and video stay on the camera.</p>
+<p class="note"><strong>Contact:</strong> <a href="mailto:sunyukun9@gmail.com?subject=Filmpost%20support">sunyukun9@gmail.com</a>. During the TestFlight beta you can also send feedback from the TestFlight app (take a screenshot, then “Share Beta Feedback”). Please include your iPhone model, iOS version, camera model and firmware.</p>
+
+<h2>Requirements</h2>
+<ul>
+  <li>iPhone with iOS 18 or later.</li>
+  <li><strong>Ricoh GR IV</strong> (stock firmware; also with community firmware that keeps the stock wireless protocol). GR III and GR IIIx are documented but not yet tested.</li>
+  <li><strong>Nikon</strong> cameras with Wi‑Fi (PTP/IP): experimental, not yet tested with real hardware. SnapBridge Bluetooth pairing is not supported.</li>
+</ul>
+
+<h2>Pair a GR camera</h2>
+<ol>
+  <li>On the camera: Menu › Setup › Bluetooth › Pairing. Keep it close to the iPhone.</li>
+  <li>In Filmpost, tap <em>Find Camera</em> and choose your camera in the system sheet. If it does not appear, tap <em>Search with Bluetooth instead</em>.</li>
+  <li>Allow the iOS prompts to pair and to join the camera’s Wi‑Fi network.</li>
+</ol>
+<p>You pair once. After that, new photos are copied while Filmpost is open, or with one tap on <em>Sync Now</em>.</p>
+
+<h2>Frequently asked questions</h2>
+<dl>
+  <dt>Does it transfer in the background or with the screen locked?</dt>
+  <dd>Not fully. iOS only lets an app join a camera’s Wi‑Fi network while the app is in use. Filmpost can notice new shots over Bluetooth in the background and remind you; the originals arrive as soon as you open the app. We do not use tricks such as silent audio or fake location to stay awake.</dd>
+  <dt>Are my photos changed or compressed?</dt>
+  <dd>No. The exact JPEG file from the camera is saved to Photos. Filmpost checks size, JPEG structure and a SHA‑256 checksum before saving, and never deletes anything from the camera.</dd>
+  <dt>Why is a photo marked “Film Unknown”?</dt>
+  <dd>Filmpost names the look only from the camera’s own metadata (and, for community film packs, from the install history you enter). It never guesses from colours. You can tag photos by hand in the Library.</dd>
+  <dt>Which albums does it create?</dt>
+  <dd>With full Photos access and automatic albums on: a “Filmpost” folder with albums by camera, look, date and place. With add‑only access, photos are saved without albums.</dd>
+  <dt>Can I try it without a camera?</dt>
+  <dd>Yes. Choose <em>Try Demo Mode instead</em> during setup. Demo Mode uses a simulated camera, is clearly labelled, and does not touch your Photos library.</dd>
+</dl>
+
+<h2>Troubleshooting</h2>
+<ul>
+  <li><strong>“The camera did not answer”:</strong> make sure the camera is on, nearby, and its battery is above 15%. Try Sync Now again.</li>
+  <li><strong>Wi‑Fi join fails:</strong> forget the camera in Filmpost (Cameras › your camera › Forget), then pair again from the camera’s Bluetooth menu.</li>
+  <li><strong>No albums:</strong> Settings › Privacy › Photos › Filmpost › Full Access, and turn on automatic albums in Filmpost.</li>
+  <li><strong>Diagnostics:</strong> In Filmpost, Settings › Export Diagnostics creates a redacted text file (no Wi‑Fi names, passwords, serial numbers or locations). It leaves your phone only if you share it.</li>
+</ul>
+
+<h2>About</h2>
+<p class="muted">Filmpost is an independent app. It is not made, endorsed or supported by Ricoh, Pentax, Nikon or any camera or film manufacturer. Camera names are used only to describe compatibility.</p>
+</main>
+<footer>© 2026 Yukun Sun · <a href="privacy.html">Privacy Policy</a></footer>
+</body>
+</html>
